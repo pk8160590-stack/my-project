@@ -1,0 +1,124 @@
+/* NAVBAR */
+.navbar {
+    background: #1a1f36;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+}
+
+/* LOGO */
+.logo a {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #c7d2ff;
+}
+
+/* PROFILE MENU */
+.profile-menu {
+    position: relative;
+}
+/* Order summary image */
+.order-summary img {
+    width: 50px; /* adjust as needed */
+    height: 50px;
+    border-radius: 8px;
+    display: block;
+    margin: 20px auto; /* center the image */
+}
+/* Buy Now button in navbar */
+.btn-buy {
+    background-color: #f59e0b; /* orange color */
+    color: white;
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 20px; /* space from other items */
+    transition: 0.3s;
+}
+
+.btn-buy:hover {
+    background-color: #d97706; /* darker orange on hover */
+    color: white;
+}
+
+/* PROFILE CIRCLE */
+.profile-initial {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #e06f06;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* DROPDOWN (HIDDEN BY DEFAULT) */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 48px;
+    right: 0;
+    background: #ffffff;
+    border-radius: 6px;
+    list-style: none;
+    padding: 8px 0;
+    min-width: 150px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    z-index: 999;
+}
+
+/* SHOW ONLY WHEN CLASS IS ADDED */
+.dropdown.show {
+    display: block;
+}
+
+.dropdown li {
+    padding: 10px 20px;
+}
+
+.dropdown li a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.dropdown li a:hover {
+    color: #ff6347;
+}
+
+.dropdown li {
+    padding: 8px 18px;
+}
+
+.dropdown li a {
+    color: #333;
+    font-size: 14px;
+}
